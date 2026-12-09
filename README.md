@@ -334,3 +334,19 @@ flowchart TB
 | Викрадений телефон дозволяє відчинити двері | Дозволити відчинення тільки з локальної панелі, відкликати доступ утраченого телефона |
 | Розряджений браслет створює хибне відчуття захищеності | Контролювати заряд і доступність, передбачити окрему стаціонарну кнопку SOS |
 
+## Висновки
+
+Найбільший потік даних створює насос — понад 3 ГБ за добу, тому на місці варто обчислювати спектральні ознаки. Для теплиці достатньо близько 1,11 МБ на добу, але керування також залишається локальним через вимогу автономності. У паркінгу та будинку локальний сервер узгоджує події від багатьох вузлів. У холодовому ланцюгу реєстратор має зберегти докази навіть тоді, коли жоден зовнішній сервіс недоступний.
+
+## Джерела
+
+Дата звернення до кожного джерела — **09.12.2026**.
+
+1. Sensirion. [SCD41 — вимірювання CO₂, температури й вологості](https://sensirion.com/products/catalog/SCD41).
+2. CDC. [Vaccine Storage and Handling — матеріали щодо зберігання й транспортування вакцин](https://www.cdc.gov/vaccines/hcp/storage-handling/index.html).
+3. The Things Network. [LoRaWAN Architecture — роль шлюзів і мережевого сервера](https://www.thethingsnetwork.org/docs/lorawan/architecture/).
+4. IoT-Shop. [KSK P01 — принцип дії, монтаж і ціна датчика](https://iot-shop.de/en/shop/ksk-150420-p-ksk-p01-lorawan-parking-sensor-magnetic-radar-inground-11026).
+5. IoT-Shop. [Milesight UG67 — характеристики та ціна зовнішнього шлюзу](https://iot-shop.de/en/shop/type-gateway-7/mil-ug67-l08gl-868-milesight-ug67-lorawan-outdoor-gateway-10806).
+6. Analog Devices. [ADXL355 — цифровий тривісний акселерометр і технічна документація](https://www.analog.com/en/products/adxl355.html).
+7. NIST. [NISTIR 8259 Series — базові можливості кіберзахисту IoT-пристроїв](https://www.nist.gov/itl/applied-cybersecurity/nist-cybersecurity-iot-program/nistir-8259-series).
+
